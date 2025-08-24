@@ -17,13 +17,13 @@
 
 ---
 
-# 📝 Daily Nro.: -
-- **Duración:** -  
-- **Fecha:** -  
-- **Hora:** -  
+# 📝 Daily Nro.: 1
+- **Duración:** 1hs  
+- **Fecha:** 19/08/2025  
+- **Hora:** 22hs  
 
 ## 📌 Temas hablados
-- -  
+- Terminar de asignar las tareas  
 
 ## ⚠️ Inconvenientes
 - -  
