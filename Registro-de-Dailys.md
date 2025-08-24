@@ -31,3 +31,20 @@
 ## ✅ Resolución del incidente
 - -  
 ```
+
+---
+
+# 📝 Daily Nro.: 2
+- **Duración:** 1hs  
+- **Fecha:** 23/08/2025  
+- **Hora:** 20hs  
+
+## 📌 Temas hablados
+- realizacion de tareas varias  
+
+## ⚠️ Inconvenientes
+- -  
+
+## ✅ Resolución del incidente
+- -  
+```
