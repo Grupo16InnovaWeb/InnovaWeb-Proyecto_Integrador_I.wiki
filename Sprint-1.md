@@ -1,1 +1,42 @@
-Asd
+---
+
+# 📝 Sprint Planning — Sprint 1
+
+**Fecha:** 13/09/2025
+
+**Asistentes:**
+
+* Ricardo
+* Fernando
+* Johana
+* Nicolás
+* Laura
+* Marianela
+
+---
+
+## 🎯 Objetivo
+
+Definir las **User Stories** a desarrollar y revisar las correcciones solicitadas del Sprint 0.
+
+---
+
+## 📌 Temas Tratados
+
+* ✅ **Merge de `develop` a `main`** antes de cerrar el Sprint 1.
+* ✅ **Revisión de Contributors** para que todos los integrantes figuren en el repositorio.
+* ✅ **Completar página Home de la Wiki** con resumen del proyecto, tecnologías utilizadas y enlaces relevantes.
+* ✅ **Corregir DER**: entregarlo como diagrama gráfico y **hacer accesible el diagrama de clases**.
+* ✅ **Documentar estructura de carpetas** de frontend y backend.
+* ✅ **Revisar documento IEEE830** siguiendo el modelo sugerido
+---
+
+## 📎 Notas
+
+* Se asignaron responsables para cada tarea.
+* Se actualizó el backlog del Sprint con las actividades anteriores.
+* Cada integrante debe reflejar en la Wiki su participación en las ceremonias Scrum y avances individuales.
+
+---
+
+
