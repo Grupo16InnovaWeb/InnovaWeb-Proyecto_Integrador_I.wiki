@@ -8,6 +8,6 @@ Bienvenidos a InnovaWeb wiki!
 
 Objetivo: Entregar una aplicación modular, fácil de desplegar y con estructura clara para trabajo en equipo.
 
-*Herramientas auxiliares
+*Herramientas auxiliares*
 
 - Git / GitHub
