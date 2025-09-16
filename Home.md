@@ -4,6 +4,7 @@ Este espacio documenta la estructura, tecnologías y lineamientos de desarrollo 
 _______________________________________________________________________________________________________
 
 🖥️ **Tecnologías utilizadas**
+
 🔹 Frontend
 
 HTML5 → Estructura del contenido
