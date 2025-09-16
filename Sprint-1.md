@@ -2,6 +2,33 @@
 
 # 📝 Sprint Planning — Sprint 1
 
+Daily – Registro 11/09/2025
+
+Registro: Nicolás Tello
+
+Asistentes:
+Laura, Nicolás, Fernando, Johana, Marianela, Ricardo
+
+## 🎯 Objetivo:
+Preparar la planificación inicial y los recursos para el Sprint 1.
+
+## 📌 Temas Tratados:
+
+Revisión de herramientas y repositorio.
+
+Definición preliminar de roles del equipo.
+
+Levantamiento inicial de requerimientos básicos.
+
+## 📝 Notas:
+
+Acordaron reunión de planificación formal para el día siguiente.
+
+Se definieron reuniones diarias para seguimiento del Sprint.
+
+---
+
+
 **Fecha:** 12/09/2025 (Registro por Laura Molina)
 
 **Asistentes:**
