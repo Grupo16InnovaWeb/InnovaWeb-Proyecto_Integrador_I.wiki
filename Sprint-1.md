@@ -76,4 +76,6 @@ Se actualizó el backlog del Sprint con las actividades pendientes y completadas
 ## 🧾 Historia de Usuario: (realizado por Laura Molina)
 🔗 https://docs.google.com/spreadsheets/d/1MRfiEEQKgkjvfnJXdgqHdNpZNDti-HFT/edit?usp=sharing&ouid=117028037674310765777&rtpof=true&sd=true
 
-
+VIDEO - SPRINT 1 
+Demostración de funcionalidades implementadas en el Sprint 1 del proyecto InnovaWeb.
+https://drive.google.com/file/d/1GJBHrqKw0iJvskfEjfr1eG_CGqYUG6Go/view?usp=drive_link
