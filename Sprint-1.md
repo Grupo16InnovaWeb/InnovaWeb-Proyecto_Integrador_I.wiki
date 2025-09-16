@@ -39,7 +39,7 @@ Definir las **User Stories** a desarrollar y revisar las correcciones solicitada
 
 ---
 
-## 🧾 Historia de Usuario:
+## 🧾 Historia de Usuario: (realizado por Laura Molina)
 🔗 https://docs.google.com/spreadsheets/d/1MRfiEEQKgkjvfnJXdgqHdNpZNDti-HFT/edit?usp=sharing&ouid=117028037674310765777&rtpof=true&sd=true
 
 
