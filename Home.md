@@ -1,68 +1,75 @@
-📘 Bienvenidos a la InnovaWeb Wiki
+🚀 **Bienvenidos a la InnovaWeb Wiki** 
 
-Este espacio tiene como objetivo documentar la estructura, tecnologías y lineamientos de desarrollo del proyecto InnovaWeb.
+Este espacio documenta la estructura, tecnologías y lineamientos de desarrollo del proyecto InnovaWeb.
+_______________________________________________________________________________________________________
 
-🖥️ Tecnologías utilizadas
+🖥️ **Tecnologías utilizadas**
 🔹 Frontend
 
-HTML5 – Estructura del contenido.
+HTML5 → Estructura del contenido
 
-CSS3 – Estilos y diseño responsivo.
+CSS3 → Estilos y diseño responsivo
 
-JavaScript (ES6+) – Lógica del lado del cliente.
+JavaScript (ES6+) → Lógica del lado del cliente
 
-Bootstrap – Componentes y maquetación ágil.
+Bootstrap → Componentes y maquetación ágil
 
 🔹 Backend
 
-Python – Lógica de negocio y API.
+Python → Lógica de negocio y API
 
 🔹 Base de Datos
 
-MySQL – Persistencia de datos relacional.
+MySQL → Persistencia de datos relacional
+_______________________________________________________________________________________________________
 
-🎯 Objetivo del proyecto
+
+🎯 **Objetivo del proyecto**
 
 Desarrollar una aplicación modular, escalable y fácil de desplegar, con una arquitectura clara que facilite el trabajo colaborativo en equipo.
+_______________________________________________________________________________________________________
+👥 **Contribución** 
 
-🔧 Herramientas auxiliares
+Clonar el repositorio
 
-Git / GitHub – Control de versiones y gestión colaborativa del código.
+Crear una rama: feature/nombre-funcionalidad
 
-Issues y Pull Requests – Flujo de trabajo para revisión y mejora continua.
+Realizar cambios y pruebas
 
-Documentación en Wiki – Centralización de la información del proyecto.
+Enviar un Pull Request con descripción clara
+_______________________________________________________________________________________________________
 
-📂 Estructura esperada del proyecto
-InnovaWeb/
-│── frontend/        # Código del lado del cliente
+🔧 **Herramientas auxiliares**
+
+Git / GitHub → Control de versiones
+
+Issues y Pull Requests → Flujo de trabajo colaborativo
+
+Wiki → Documentación centralizada
+_______________________________________________________________________________________________________
+
+
+📌 **Próximos pasos**
+
+Definir estándares de codificación
+
+Integrar pruebas automatizadas
+
+Preparar despliegue en entorno productivo
+_______________________________________________________________________________________________________
+📂 Estructura del proyecto InnovaWeb
+```
+│
+├── frontend/        # Código del lado del cliente
 │   ├── css/
 │   ├── js/
 │   └── index.html
 │
-│── backend/         # Lógica del servidor
+├── backend/         # Lógica del servidor
 │   ├── app.py
 │   └── requirements.txt
 │
-│── database/        # Scripts y backups de la BD
+├── database/        # Scripts y backups de la BD
 │   └── schema.sql
 │
 └── docs/            # Documentación adicional
-
-👥 Contribución
-
-Clonar el repositorio.
-
-Crear una rama con el formato feature/nombre-funcionalidad.
-
-Realizar los cambios y pruebas necesarias.
-
-Enviar un Pull Request con una descripción clara de la mejora.
-
-🚀 Próximos pasos
-
-Definir estándares de codificación.
-
-Integrar pruebas automatizadas.
-
-Preparar despliegue en entorno productivo.
