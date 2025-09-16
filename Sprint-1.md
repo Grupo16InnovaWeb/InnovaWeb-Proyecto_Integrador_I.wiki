@@ -39,6 +39,40 @@ Definir las **User Stories** a desarrollar y revisar las correcciones solicitada
 
 ---
 
+Fecha: 14/09/2025 (Registro por Marianela Crespin)
+
+Asistentes:
+
+Fernando
+
+Johana
+
+Ricardo
+
+Nicolás
+
+Laura
+
+Marianela
+
+🎯 Objetivo
+
+Definir y actualizar las User Stories y mantener la Wiki al día con los avances del Sprint 1.
+
+📌 Temas Tratados
+
+✅ Revisión de los Contributors del repositorio.
+
+✅ Actualización de la Wiki con User Stories y documentación del proyecto.
+
+✅ Correcciones en DER y estructura de carpetas de frontend y backend.
+
+📎 Notas
+
+Se asignaron responsables para cada tarea.
+
+Se actualizó el backlog del Sprint con las actividades pendientes y completadas.
+
 ## 🧾 Historia de Usuario: (realizado por Laura Molina)
 🔗 https://docs.google.com/spreadsheets/d/1MRfiEEQKgkjvfnJXdgqHdNpZNDti-HFT/edit?usp=sharing&ouid=117028037674310765777&rtpof=true&sd=true
 
