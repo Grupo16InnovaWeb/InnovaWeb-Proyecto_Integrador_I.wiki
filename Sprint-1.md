@@ -119,7 +119,17 @@ Fernando
 
 Johana
 
-Ricardo
+Ricardo: colabore en esta instancia con
+
+🔄 Merge de ramas y resolución de conflictos
+Realicé la integración de la rama develop a main para consolidar los avances del equipo en la versión estable del sprint.
+
+Durante el proceso, solucioné algunos conflictos de merge analizando los cambios y asegurando que se preservara toda la funcionalidad desarrollada.
+
+📋 Actualización de documentación
+Corregí y actualicé el diagrama DER que presentaba problemas de visualización.
+
+El diagrama ahora está disponible y accesible para todo el equipo en la documentación del proyecto.
 
 Nicolás
 
