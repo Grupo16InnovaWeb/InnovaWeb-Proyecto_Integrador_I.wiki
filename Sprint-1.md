@@ -2,6 +2,33 @@
 
 # 📝 Sprint Planning — Sprint 1
 
+**Fecha:** 12/09/2025 (Registro por Laura Molina)
+
+**Asistentes:**
+* Laura
+* Nicolas
+* Fernando
+* Johana
+* Marianela
+* Ricardo
+---
+## 🎯 Objetivos:
+Preparar el terreno para el inicio del Sprint 1, establecer estructura y asignaciones iniciales.
+
+## 📌 Temas Tratados:
+
+-Revisión de la estructura general del proyecto: Se definieron los primeros módulos del sistema y la organización básica del código.
+
+-Ajuste de la planificación del Sprint 1: Se discutieron los primeros entregables y se estableció un cronograma tentativo para las primeras tareas.
+
+-Definición de estándares de desarrollo: Se establecieron normas básicas de codificación y documentación para mantener la coherencia en el proyecto.
+
+Notas:
+
+Se alinearon los objetivos iniciales y se distribuyeron responsabilidades preliminares entre los miembros del equipo.
+
+---
+
 **Fecha:** 13/09/2025 (Registro por Fernando Andreoli)
 
 **Asistentes:**
