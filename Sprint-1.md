@@ -79,3 +79,49 @@ Se actualizó el backlog del Sprint con las actividades pendientes y completadas
 VIDEO - SPRINT 1 
 Demostración de funcionalidades implementadas en el Sprint 1 del proyecto InnovaWeb.
 https://drive.google.com/file/d/1GJBHrqKw0iJvskfEjfr1eG_CGqYUG6Go/view?usp=drive_link
+
+
+
+Daily – Registro del 15/09/2025
+
+Registro por: Johana Acosta
+
+Asistentes:
+
+Fernando
+
+Johana
+
+Ricardo
+
+Nicolás
+
+Laura
+
+Marianela
+
+* Objetivo
+
+Actualizar la documentación del proyecto y mantener la visibilidad de las tareas del Sprint 1.
+
+-- Temas Tratados
+
+->Revisión de los Contributors del repositorio y permisos.
+
+--> Actualización del documento IEEE 830 con los últimos cambios y estructura de requisitos.
+
+--> Revisión y corrección de diagramas: DER, clases y flujo de datos.
+
+--> Ajustes en la estructura de carpetas de Frontend (css/, js/, img/) y Backend (sql/, src/).
+
+--> Verificación de la visibilidad del Kanban y asignación de responsables a cada tarea.
+
+-->Actualización del backlog del Sprint 1 con actividades completadas y pendientes.
+
+📎 Notas
+
+Se confirmaron los responsables de cada tarea para mantener seguimiento diario.
+
+Se coordinó la integración de documentación en la carpeta docs/ del repositorio.
+
+Se destacó la necesidad de mantener la Wiki y los diagramas actualizados conforme avance el desarrollo.
