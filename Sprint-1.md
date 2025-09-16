@@ -2,7 +2,7 @@
 
 # 📝 Sprint Planning — Sprint 1
 
-**Fecha:** 13/09/2025
+**Fecha:** 13/09/2025 (Registro por Fernando Andreoli)
 
 **Asistentes:**
 
