@@ -42,13 +42,3 @@ Bloqueos
 
 Ninguno
 
-Positivo: Se organizó el repositorio y la documentación inicial. 
-
-Por mejorar: Necesitamos ser más puntuales en los dailys. Definir antes las tareas de cada miembro para no solaparnos.
-
-Acciones: Distribuir mejor las tareas. Seguir con reuniones cortas y al día.
-
-  Incremento: Se presentan las funcionalidades iniciales implementadas y operativas. Logros: Se detalla lo alcanzado y su relación con los objetivos del sprint. Video: Se realiza un video explicativo sobre las funcionalidades desarrolladas. Adjuntamos el siguiente link del video a la wiki y en el foro, tal como fue requerido.
-
-https://drive.google.com/file/d/1suspMUD9f6Iq_IkI_WiyuI62WvXplieh/view?usp=sharing
-
