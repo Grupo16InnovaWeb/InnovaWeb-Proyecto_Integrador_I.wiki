@@ -1,32 +1,46 @@
-Sprint 0: Puesta en marcha
+Sprint 0 – Preparación del Entorno y Conceptualización (19/08/2025 – 30/08/2025)
 
-Inicio: 20/08/2025 Fin: 26/08/2025
+Objetivo: Configurar el entorno de desarrollo, preparar documentación inicial y conceptualizar la estructura del proyecto.
 
-Objetivos: Desarrollar un sitio web Inicial grupal. Crear repositorio en la organización. Definir nombre del proyecto y producto a comercializar. Documentar tecnologías en el README. Armar estructura inicial del sitio.
+Daily Nro.: 2
 
--Dailys (Sprint 0)
+Duración: 1h
 
-Daily 1 – 21/08/2025
+Fecha: 23/08/2025
 
-Hecho ayer: Creación del repositorio en GitHub. Hacer hoy: Editar README con información técnica. 
+Hora: 20hs
 
-Daily 2 – 22/08/2025
+Temas tratados
 
-Hecho ayer: Se inició la documentación en la Wiki. Hacer hoy: Definir menú de navegación del sitio. Bloqueos: Falta definir responsabilidades del equipo.
+Configuración de entornos locales (XAMPP, editores de código)
 
-Daily 3 – 23/08/2025
+Creación de ramas personales
 
-Hecho ayer: Propuesta inicial de diagrama de clases. Hacer hoy: Subir diagrama al repositorio Bloqueos: Dudas sobre relación entre usuario y carrito.
+Inicio de documentación en la Wiki y planificación de SRS (IEEE 830)
 
-Daily 4 – 24/08/2025
+Bloqueos
 
-Hecho ayer: Avance en asignación de roles del equipo. Hacer hoy: Organizar modelo relacional para base de datos. Bloqueos: Ninguno.
+Diferencias en versiones de entornos locales
 
-Daily 5 – 25/08/2025
+Daily Nro.: 3
 
-Hecho ayer: Se completó la estructura del menú. Hacer hoy: Cerrar documentación de Sprint 0. 
+Duración: 1h
 
-🔹 Retrospective – Sprint 0
+Fecha: 25/08/2025
+
+Hora: 20hs
+
+Temas tratados
+
+Revisión de estructura de carpetas y archivos iniciales
+
+Avance en diagramas DER y diagramas de clases
+
+Definición de historias de usuario y tareas del backlog
+
+Bloqueos
+
+Ninguno
 
 Positivo: Se organizó el repositorio y la documentación inicial. 
 
