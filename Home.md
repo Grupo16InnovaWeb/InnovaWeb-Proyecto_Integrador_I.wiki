@@ -1,9 +1,9 @@
-🚀 **Bienvenidos a la InnovaWeb Wiki** 
+ **Bienvenidos a la InnovaWeb Wiki** 
 
 Este espacio documenta la estructura, tecnologías y lineamientos de desarrollo del proyecto InnovaWeb.
 _______________________________________________________________________________________________________
 
-🖥️ **Tecnologías utilizadas**
+ **Tecnologías utilizadas**
 
 🔹 Frontend
 
@@ -11,7 +11,7 @@ HTML5 → Estructura del contenido
 
 CSS3 → Estilos y diseño responsivo
 
-JavaScript (ES6+) → Lógica del lado del cliente
+JavaScript → Lógica del lado del cliente
 
 Bootstrap → Componentes y maquetación ágil
 
@@ -25,11 +25,11 @@ MySQL → Persistencia de datos relacional
 _______________________________________________________________________________________________________
 
 
-🎯 **Objetivo del proyecto**
+ **Objetivo del proyecto**
 
 Desarrollar una aplicación modular, escalable y fácil de desplegar, con una arquitectura clara que facilite el trabajo colaborativo en equipo.
 _______________________________________________________________________________________________________
-👥 **Contribución** 
+ **Contribución** 
 
 Clonar el repositorio
 
@@ -40,7 +40,7 @@ Realizar cambios y pruebas
 Enviar un Pull Request con descripción clara
 _______________________________________________________________________________________________________
 
-🔧 **Herramientas auxiliares**
+ **Herramientas auxiliares**
 
 Git / GitHub → Control de versiones
 
@@ -50,7 +50,7 @@ Wiki → Documentación centralizada
 _______________________________________________________________________________________________________
 
 
-📌 **Próximos pasos**
+ **Próximos pasos**
 
 Definir estándares de codificación
 
@@ -61,10 +61,22 @@ ________________________________________________________________________________
 📂 Estructura del proyecto InnovaWeb
 ```
 │
-├── frontend/        # Código del lado del cliente
+├── Frontend/        # Código del lado del cliente
 │   ├── css/
 │   ├── js/
-│   └── index.html
+│   └── img/
+│   │ 
+│   ├── index.html
+│   ├── login.html
+│   ├── registro.html
+│   └── quienes.html
+|   ├── contacto.html
+|   ├── favico.ico
+│   
+│  
+│   
+│   
+|
 │
 ├── backend/         # Lógica del servidor
 │   ├── app.py
